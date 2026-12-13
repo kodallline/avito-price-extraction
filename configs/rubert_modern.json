@@ -1,0 +1,14 @@
+{
+  "repo": "deepvk/RuModernBERT-small",
+  "revision": "cdfe49388e1f5261c69e4b1c8c41fa9e60b9ebef",
+  "branch": "patched-tokenizer",
+  "license": "Apache-2.0",
+  "sha256": {
+    "README.md": "7f224f1a1327e9e1fa717a042f62c1ad937024b777a338398c541386ecdb8b20",
+    "config.json": "d4f8f0dfbd06ed043f375bc6a6e02fb152498801061039d60b02a0ee7ac6f85b",
+    "special_tokens_map.json": "2ea3c1eb27baf06d75115d453c067c1832d7101a97243b298a4af8d59c916d62",
+    "tokenizer.json": "a648622822a938fca174540ec4bf7753541cb4130aaf52b120b186d33fae6ee6",
+    "tokenizer_config.json": "3abfa4d377bae0c112d08dc02d7705657704da4484dbb661e9a35c5155b8febc",
+    "model.safetensors": "158fd01b16ad1d8dfd9bb7c3cf5efd3ac1dd99ef52544e3d524cfbc2de29d230"
+  }
+}

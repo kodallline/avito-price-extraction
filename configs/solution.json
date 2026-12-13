@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "modern_seed": 5042,
+  "modern_depth": 6,
+  "train_projection_sha256": "04ba63d78c42a5461769dbdf310c05de0a3a745814238482541d9c928e5a7431",
+  "csv_sha256": {
+    "train": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70",
+    "val": "19d424038a373db9539ddcbbd61371c309a034bc66d46dbd2610403ff60823e6",
+    "test": "65e360217585efa520e1ac7959b6d2a3fab107ea40c38950f76c11f5089b3d4c"
+  }
+}
